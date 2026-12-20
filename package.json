@@ -1,0 +1,18 @@
+{
+  "name": "ai-smart-scanner-gemini",
+  "version": "2.0.0",
+  "description": "Mobile-first AI visual inventory scanner using Google Gemini API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
